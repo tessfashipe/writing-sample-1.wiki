@@ -1,13 +1,11 @@
+# Heading 1
+
 Here is my text.
 
-## It is here
-
-### Heading 3
 
 Welcome to the writing-sample-1 wiki!
-
 |col1 |col2 | col3|
---- |---|---|
+--- |---|---|---|
 
 
 Example:
