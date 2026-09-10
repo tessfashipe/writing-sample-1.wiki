@@ -2,10 +2,12 @@
 
 Here is my text.
 
+![alt](url)
 
 Welcome to the writing-sample-1 wiki!
+
 |col1 |col2 | col3|
---- |---|---|---|
+--- |---| --- |
 
 
 Example:
